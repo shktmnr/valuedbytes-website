@@ -1,0 +1,10 @@
+{
+  "name": "valuedbytes-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check studio/site.js && node --check smartpaper/app.js && node --check smartpaper/plans.mjs && node --check smartpaper/config.js"
+  }
+}

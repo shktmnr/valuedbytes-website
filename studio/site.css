@@ -206,6 +206,8 @@ body[data-motion="paused"] .aurora, body[data-motion="paused"] .typing-caret { a
 .products { background:radial-gradient(ellipse at 0 90%,#cdeef6a8,transparent 50%),linear-gradient(115deg,#f6fcff,#f1f2ff); }
 .product-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:17px; }
 .product-art { aspect-ratio:2; background:#142439; }
+.product-art.smart-paper-art { background:linear-gradient(120deg,#fff,#f3f9ff); }
+.product-art.smart-paper-art img { object-fit:contain; padding:10px; mix-blend-mode:multiply; }
 .p-body { width:100%; flex:1; display:flex; flex-direction:column; padding:18px 17px 16px; }
 .p-category { display:flex; align-items:center; gap:6px; font-weight:680; font-size:8.6px; line-height:1.55; letter-spacing:.105em; }
 .p-category i { width:5px; height:5px; background:currentColor; border-radius:50%; }
